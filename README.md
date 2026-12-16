@@ -1,4 +1,4 @@
-# 🚀 DSA-PRACTICE
+# 🚀 DSA-PRACTICE-Striver-Sheet
 
 Welcome to **DSA-PRACTICE**! This repository contains my journey of learning and practicing **Data Structures and Algorithms (DSA)** through coding problems, solutions, and programming exercises.
 
