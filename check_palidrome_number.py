@@ -12,3 +12,7 @@ if n == result:
     print("Palidrome Number")
 else:
     print("Not Palidrome")
+
+
+# time complexity = O(log10 (N))
+# space complexity = O(1)

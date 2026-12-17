@@ -18,3 +18,7 @@ if n == result:
     print("Armstrong", result)
 else:
     print("Not Armstrong", result)
+
+
+# time complexity = O(log10 (N))
+# space complxity = o(1)
