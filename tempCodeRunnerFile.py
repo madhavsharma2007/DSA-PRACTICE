@@ -1,0 +1,1 @@
+print(reverArray(nums, 1, 5)) 

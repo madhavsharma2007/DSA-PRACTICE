@@ -14,3 +14,5 @@ def func(N):
     return N + func(N-1)
 
 print(func(10))
+
+# TIME COMPLEXITY AND SPACE COMPLEXITY = O(N) for both parametrized and functional recursion
