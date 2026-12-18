@@ -26,3 +26,20 @@ for num in m:
         print(0)
     else:
         print(hash_list[num])
+
+
+#Character hashing
+s = "azyxyyzaaaa"
+q  = ["d","a","y","x"]
+hash_list2 = [0] * 26
+for ch in s:
+    ascii_val = ord(ch)
+    index = ascii_val - 97
+    hash_list2[index] += 1
+for ch in q:
+    ascii_val = ord(ch)
+    index = ascii_val - 97
+    print(hash_list2[index])
+
+#time complexity O(N+M) and space complexity O(1)
+
